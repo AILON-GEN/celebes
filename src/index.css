@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-primary: #064e3b;
+  --color-brand-secondary: #022c22;
+  --color-brand-accent: #fbbf24;
+  --color-emerald-custom: #10b981;
+  --color-brand-gold: #D4AF37;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-stone-950 text-stone-100 antialiased h-full;
+    background: radial-gradient(circle at 0% 0%, #064e3b 0%, #022c22 100%);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-xl;
+  }
+
+  .glass-dark {
+    @apply bg-black/30 backdrop-blur-2xl border border-white/10 shadow-2xl;
+  }
+
+  .glass-green {
+    @apply bg-emerald-950/40 backdrop-blur-xl border border-emerald-500/20 shadow-xl;
+  }
+
+  .section-padding {
+    @apply py-24 px-6 md:px-12 lg:px-24;
+  }
+}
+
